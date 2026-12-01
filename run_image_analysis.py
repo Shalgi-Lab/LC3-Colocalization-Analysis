@@ -2,7 +2,7 @@
 #python D:\amal\scripts\amal_main_transmitted_light.py
 #exec(open(r'D:\BCF\people\amal\scripts\amal otsu - Copy.py').read())
 print('hi')
-exec(open(r'D:\amal\scripts\amal_functions.py').read())
+exec(open(r'D:\amal\scripts\image_analysis_utils.py').read())
 
 def add_image_number(df):
 	number = []
