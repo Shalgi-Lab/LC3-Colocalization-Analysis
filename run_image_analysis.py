@@ -1,8 +1,5 @@
-#D:\python\cellpose_venv\Scripts\activate.ps1
-#python D:\amal\scripts\amal_main_transmitted_light.py
-#exec(open(r'D:\BCF\people\amal\scripts\amal otsu - Copy.py').read())
-print('hi')
-exec(open(r'D:\amal\scripts\image_analysis_utils.py').read())
+print('Start')
+exec(open(r'D:\scripts\image_analysis_utils.py').read())
 
 def add_image_number(df):
 	number = []
@@ -22,7 +19,7 @@ viewer = napari.Viewer()
 time_start = time.time()
 
 # choose projects and iterate through them
-folder     = r'D:\amal\projects'
+folder     = r'D:\projects'
 projects   = os.listdir(folder)
 projects   = ['2026-01-05 mut HTT and lc3B','2026-01-05 mut TDP43 and lc3B']
 projects   = ['2026-04-30 Set of FUS 9.11 NEW']
